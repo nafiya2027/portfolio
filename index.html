@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nafiya — Web Developer</title>
+<meta name="description" content="Nafiya — Web Developer intern specializing in HTML, CSS, JavaScript, Bootstrap, Node.js, Express.js and MongoDB.">
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- Bootstrap 5 -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+
+<!-- Custom Styles -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Custom cursor dot -->
+<div class="cursor-dot" id="cursorDot"></div>
+
+<!-- Progress bar -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- ===================== NAVBAR ===================== -->
+<nav class="navbar navbar-expand-lg fixed-top custom-navbar" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand brand-mark" href="#top">
+      NF<span class="dot">.</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Toggle navigation">
+      <span class="toggler-line"></span>
+      <span class="toggler-line"></span>
+      <span class="toggler-line"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+        <li class="nav-item"><a class="nav-link" href="#about"><span class="nav-index">01</span>About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#stack"><span class="nav-index">02</span>Stack</a></li>
+        <li class="nav-item"><a class="nav-link" href="#experience"><span class="nav-index">03</span>Experience</a></li>
+        <li class="nav-item"><a class="nav-link" href="#work"><span class="nav-index">04</span>Work</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact"><span class="nav-index">05</span>Contact</a></li>
+        <li class="nav-item ms-lg-2">
+          <a class="btn btn-nav-resume" href="#contact">Let's talk<i class="bi bi-arrow-up-right ms-1"></i></a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ===================== HERO ===================== -->
+<header id="top" class="hero-section">
+  <div class="hero-bg-grid"></div>
+  <div class="container">
+    <div class="row align-items-center gy-5">
+      <div class="col-lg-7">
+        <div class="reveal-up">
+          <span class="eyebrow"><span class="eyebrow-pulse"></span>Currently interning as a Web Developer</span>
+        </div>
+        <h1 class="hero-title reveal-up" data-delay="1">
+          Hi, I'm <span class="text-accent-indigo">Nafiya</span><br>
+          I build things <br class="d-none d-md-block"> for the <span class="hero-underline">web</span>.
+        </h1>
+        <p class="hero-sub reveal-up" data-delay="2">
+          A Web Developer who takes an idea from a browser tab all the way down
+          to the database row — writing the HTML that structures it, the JS that
+          moves it, and the server that stores it.
+        </p>
+        <div class="d-flex flex-wrap gap-3 reveal-up" data-delay="3">
+          <a href="#work" class="btn btn-primary-glow">View my work <i class="bi bi-arrow-down ms-2"></i></a>
+          <a href="#contact" class="btn btn-outline-ink">Get in touch</a>
+        </div>
+
+        <div class="hero-socials reveal-up" data-delay="4">
+          <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+          <a href="https://www.linkedin.com/in/nafiya-rafi-492b75372" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          <a href="mailto:nafiya@example.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
+        </div>
+      </div>
+
+      <div class="col-lg-5">
+        <!-- Signature element: layered request pipeline -->
+        <div class="pipeline-card reveal-up" data-delay="2">
+          <div class="pipeline-card-head">
+            <span class="pipeline-dot red"></span>
+            <span class="pipeline-dot yellow"></span>
+            <span class="pipeline-dot green"></span>
+            <span class="pipeline-file">request.flow</span>
+          </div>
+          <div class="pipeline-body" id="pipelineBody">
+            <div class="pipe-layer" data-layer="client">
+              <div class="pipe-icon"><i class="bi bi-window"></i></div>
+              <div>
+                <div class="pipe-title">Client</div>
+                <div class="pipe-tags">HTML · CSS · JS · Bootstrap</div>
+              </div>
+            </div>
+            <div class="pipe-connector"><span class="pipe-packet"></span></div>
+            <div class="pipe-layer" data-layer="server">
+              <div class="pipe-icon"><i class="bi bi-hdd-network"></i></div>
+              <div>
+                <div class="pipe-title">Server</div>
+                <div class="pipe-tags">Node.js · Express.js</div>
+              </div>
+            </div>
+            <div class="pipe-connector"><span class="pipe-packet"></span></div>
+            <div class="pipe-layer" data-layer="data">
+              <div class="pipe-icon"><i class="bi bi-database"></i></div>
+              <div>
+                <div class="pipe-title">Database</div>
+                <div class="pipe-tags">MongoDB</div>
+              </div>
+            </div>
+          </div>
+          <div class="pipeline-caption">// one request, three layers, zero drama</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <a href="#about" class="scroll-cue" aria-label="Scroll down">
+    <span></span>
+  </a>
+</header>
+
+<!-- ===================== ABOUT ===================== -->
+<section id="about" class="section-about">
+  <div class="container">
+    <div class="row gy-5 align-items-start">
+      <div class="col-lg-4">
+        <p class="section-eyebrow">01 / About</p>
+        <h2 class="section-title">Every page has a<br>backend behind it.</h2>
+      </div>
+      <div class="col-lg-8">
+        <p class="about-lead">
+          I'm Nafiya, a web developer who enjoys the whole trip a click takes —
+          from a button in the DOM, through a request handler, to a document sitting
+          in a database somewhere. I like code that is easy to read at 2am and
+          interfaces that don't need an explanation.
+        </p>
+        <p class="about-body">
+          My comfort zone spans the browser and the server: I write structured,
+          accessible markup and interaction with HTML, CSS, JavaScript and Bootstrap,
+          then wire it up to Node.js and Express.js APIs backed by MongoDB. I care
+          about small details — load states, empty states, the shape of an API
+          response — because those are the things people actually feel.
+        </p>
+
+        <div class="row g-4 mt-3">
+          <div class="col-6 col-md-3">
+            <div class="stat-block">
+              <div class="stat-num" data-count="3">0</div>
+              <div class="stat-label">Layers mastered<br>(client / server / data)</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="stat-block">
+              <div class="stat-num" data-count="7">0</div>
+              <div class="stat-label">Core technologies<br>in daily use</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="stat-block">
+              <div class="stat-num" data-count="100">0</div>
+              <div class="stat-label">% of projects<br>built API-first</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="stat-block">
+              <div class="stat-num-text">MERN-<span class="text-accent-coral">ish</span></div>
+              <div class="stat-label">stack of choice</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== STACK / SKILLS ===================== -->
+<section id="stack" class="section-stack">
+  <div class="container">
+    <div class="row mb-5">
+      <div class="col-lg-6">
+        <p class="section-eyebrow">02 / Stack</p>
+        <h2 class="section-title">What runs under<br>the hood.</h2>
+      </div>
+      <div class="col-lg-6 d-flex align-items-end">
+        <p class="stack-intro">
+          Three layers, one flow. Hover a layer to see what lives there —
+          the same order a real request travels, top to bottom.
+        </p>
+      </div>
+    </div>
+
+    <div class="stack-diagram">
+      <!-- Layer 1 -->
+      <div class="stack-layer" style="--accent: var(--indigo);">
+        <div class="stack-layer-index">01</div>
+        <div class="stack-layer-main">
+          <h3>Client Layer</h3>
+          <p>What the person actually sees, touches and clicks.</p>
+          <div class="chip-row">
+            <span class="chip"><i class="bi bi-filetype-html"></i>HTML5</span>
+            <span class="chip"><i class="bi bi-filetype-css"></i>CSS3</span>
+            <span class="chip"><i class="bi bi-filetype-js"></i>JavaScript</span>
+            <span class="chip"><i class="bi bi-bootstrap-fill"></i>Bootstrap</span>
+          </div>
+        </div>
+        <div class="stack-layer-glyph"><i class="bi bi-window"></i></div>
+      </div>
+
+      <div class="stack-flow-line"><span class="flow-pulse"></span></div>
+
+      <!-- Layer 2 -->
+      <div class="stack-layer" style="--accent: var(--teal);">
+        <div class="stack-layer-index">02</div>
+        <div class="stack-layer-main">
+          <h3>Server Layer</h3>
+          <p>Routes, logic and the rules of who gets what.</p>
+          <div class="chip-row">
+            <span class="chip"><i class="bi bi-hexagon-fill"></i>Node.js</span>
+            <span class="chip"><i class="bi bi-signpost-split-fill"></i>Express.js</span>
+          </div>
+        </div>
+        <div class="stack-layer-glyph"><i class="bi bi-hdd-network"></i></div>
+      </div>
+
+      <div class="stack-flow-line"><span class="flow-pulse"></span></div>
+
+      <!-- Layer 3 -->
+      <div class="stack-layer" style="--accent: var(--coral);">
+        <div class="stack-layer-index">03</div>
+        <div class="stack-layer-main">
+          <h3>Data Layer</h3>
+          <p>Where everything gets remembered.</p>
+          <div class="chip-row">
+            <span class="chip"><i class="bi bi-database-fill"></i>MongoDB</span>
+          </div>
+        </div>
+        <div class="stack-layer-glyph"><i class="bi bi-database"></i></div>
+      </div>
+    </div>
+
+    <div class="tool-row">
+      <span class="tool-label">Also reaching for daily:</span>
+      <span class="tool-pill">Git &amp; GitHub</span>
+      <span class="tool-pill">REST APIs</span>
+      <span class="tool-pill">JSON</span>
+      <span class="tool-pill">npm</span>
+      <span class="tool-pill">Responsive Design</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== EXPERIENCE ===================== -->
+<section id="experience" class="section-experience">
+  <div class="container">
+    <div class="row mb-5">
+      <div class="col-lg-6">
+        <p class="section-eyebrow">03 / Experience</p>
+        <h2 class="section-title">Currently in progress.</h2>
+      </div>
+      <div class="col-lg-6 d-flex align-items-end">
+        <p class="stack-intro mb-0">Where I'm putting the stack to work right now.</p>
+      </div>
+    </div>
+
+    <div class="experience-card">
+      <div class="experience-status">
+        <span class="status-dot"></span> In progress
+      </div>
+      <div class="experience-main">
+        <h3>Web Developer Intern</h3>
+        <p class="experience-meta">Currently interning &middot; Building hands-on experience with real-world, full-stack projects</p>
+        <p class="experience-desc">
+          Applying HTML, CSS, JavaScript and Bootstrap on the front end while
+          learning to design REST APIs with Node.js and Express.js, and to
+          model and store data in MongoDB — turning coursework into shipped features.
+        </p>
+        <div class="chip-row small">
+          <span class="chip">HTML</span>
+          <span class="chip">CSS</span>
+          <span class="chip">JavaScript</span>
+          <span class="chip">Bootstrap</span>
+          <span class="chip">Node.js</span>
+          <span class="chip">Express.js</span>
+          <span class="chip">MongoDB</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROJECTS ===================== -->
+<section id="work" class="section-work">
+  <div class="container">
+    <div class="row mb-5">
+      <div class="col-lg-6">
+        <p class="section-eyebrow">04 / Work</p>
+        <h2 class="section-title">Selected projects.</h2>
+      </div>
+      <div class="col-lg-6 d-flex align-items-end justify-content-lg-end">
+        <p class="stack-intro mb-0">More projects landing here as the internship progresses.</p>
+      </div>
+    </div>
+
+    <div class="row g-4 justify-content-center">
+      <!-- Project 1 -->
+      <div class="col-md-8 col-lg-6">
+        <article class="project-card">
+          <div class="project-top">
+            <span class="project-tag">Front-end</span>
+            <div class="project-links">
+              <a href="#" aria-label="GitHub repo"><i class="bi bi-github"></i></a>
+              <a href="#" aria-label="Live demo"><i class="bi bi-box-arrow-up-right"></i></a>
+            </div>
+          </div>
+          <h3>Portfolio Website</h3>
+          <p>This site — a personal portfolio designed and built from scratch to showcase my skills, internship journey and future projects, with a fully responsive layout and animated UI details.</p>
+          <div class="chip-row small">
+            <span class="chip">HTML</span>
+            <span class="chip">CSS</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">Bootstrap</span>
+          </div>
+        </article>
+      </div>
+
+      <!-- Placeholder for next project -->
+      <div class="col-md-8 col-lg-6">
+        <article class="project-card project-card-empty">
+          <div class="project-top">
+            <span class="project-tag">Coming soon</span>
+          </div>
+          <h3>Your next project</h3>
+          <p>This slot is ready for your next build — maybe the first full-stack app to put Node, Express and MongoDB to work end-to-end.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section id="contact" class="section-contact">
+  <div class="container">
+    <div class="row gy-5">
+      <div class="col-lg-5">
+        <p class="section-eyebrow light">05 / Contact</p>
+        <h2 class="section-title light">Let's build the<br>next layer, together.</h2>
+        <p class="contact-lead">
+          Have a project, a role, or just an interesting problem?
+          My inbox is open.
+        </p>
+        <div class="contact-detail">
+          <i class="bi bi-envelope-fill"></i>
+          <a href="mailto:nafiya@example.com">nafiya@example.com</a>
+        </div>
+        <div class="contact-detail">
+          <i class="bi bi-geo-alt-fill"></i>
+          <span>Available for remote work</span>
+        </div>
+        <div class="hero-socials mt-4">
+          <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+          <a href="https://www.linkedin.com/in/nafiya-rafi-492b75372" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+
+      <div class="col-lg-7">
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label class="form-label" for="name">Name</label>
+              <input type="text" class="form-control" id="name" placeholder="Your name" required>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label" for="email">Email</label>
+              <input type="email" class="form-control" id="email" placeholder="you@example.com" required>
+            </div>
+            <div class="col-12">
+              <label class="form-label" for="subject">Subject</label>
+              <input type="text" class="form-control" id="subject" placeholder="What's this about?" required>
+            </div>
+            <div class="col-12">
+              <label class="form-label" for="message">Message</label>
+              <textarea class="form-control" id="message" rows="4" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <div class="col-12">
+              <button type="submit" class="btn btn-submit w-100 w-md-auto">
+                <span class="btn-text">Send message</span>
+                <i class="bi bi-arrow-right ms-2"></i>
+              </button>
+              <div class="form-note" id="formNote" aria-live="polite"></div>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer">
+  <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+    <div class="footer-brand">NF<span class="dot">.</span> <span class="footer-name">Nafiya — Web Developer</span></div>
+    <div class="footer-copy">&copy; <span id="year"></span> Nafiya. Built with HTML, CSS, Bootstrap &amp; JS.</div>
+    <a href="#top" class="back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></a>
+  </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+<!-- Custom JS -->
+<script src="script.js"></script>
+</body>
+</html>
